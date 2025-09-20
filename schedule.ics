@@ -1,0 +1,2142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Schedule Converter//mxm.dk//
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20250901T152000
+DTEND:20250901T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20250901T165500
+DTEND:20250901T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20250902T121000
+DTEND:20250902T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20250902T134500
+DTEND:20250902T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20250902T165500
+DTEND:20250902T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20250903T083000
+DTEND:20250903T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20250903T100500
+DTEND:20250903T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20250904T100500
+DTEND:20250904T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20250904T114000
+DTEND:20250904T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20250905T100500
+DTEND:20250905T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20250905T134500
+DTEND:20250905T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20250905T152000
+DTEND:20250905T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20250905T165500
+DTEND:20250905T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20250906T113000
+DTEND:20250906T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20250909T165500
+DTEND:20250909T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20250910T114000
+DTEND:20250910T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20250910T134500
+DTEND:20250910T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20250910T165500
+DTEND:20250910T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - прак.
+DTSTART:20250911T134500
+DTEND:20250911T151000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - л.р.
+DTSTART:20250911T152000
+DTEND:20250911T164500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20250912T152000
+DTEND:20250912T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20250912T165500
+DTEND:20250912T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20250913T114000
+DTEND:20250913T130500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20250913T134500
+DTEND:20250913T151000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20250913T160000
+DTEND:20250913T173000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20250915T152000
+DTEND:20250915T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20250915T165500
+DTEND:20250915T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20250916T121000
+DTEND:20250916T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20250916T134500
+DTEND:20250916T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20250916T165500
+DTEND:20250916T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20250917T083000
+DTEND:20250917T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20250917T100500
+DTEND:20250917T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20250918T100500
+DTEND:20250918T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20250918T114000
+DTEND:20250918T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20250919T100500
+DTEND:20250919T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20250919T134500
+DTEND:20250919T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20250919T152000
+DTEND:20250919T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20250919T165500
+DTEND:20250919T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20250920T113000
+DTEND:20250920T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20250923T165500
+DTEND:20250923T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20250924T114000
+DTEND:20250924T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20250924T134500
+DTEND:20250924T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20250924T165500
+DTEND:20250924T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - прак.
+DTSTART:20250925T134500
+DTEND:20250925T151000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - л.р.
+DTSTART:20250925T152000
+DTEND:20250925T164500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20250926T152000
+DTEND:20250926T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20250926T165500
+DTEND:20250926T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20250927T114000
+DTEND:20250927T130500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20250927T134500
+DTEND:20250927T151000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20250927T160000
+DTEND:20250927T173000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20250929T152000
+DTEND:20250929T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20250929T165500
+DTEND:20250929T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20250930T121000
+DTEND:20250930T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20250930T134500
+DTEND:20250930T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20250930T165500
+DTEND:20250930T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251001T083000
+DTEND:20251001T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251001T100500
+DTEND:20251001T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251002T100500
+DTEND:20251002T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251002T114000
+DTEND:20251002T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20251003T100500
+DTEND:20251003T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20251003T134500
+DTEND:20251003T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251003T152000
+DTEND:20251003T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251003T165500
+DTEND:20251003T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251004T113000
+DTEND:20251004T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251007T165500
+DTEND:20251007T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251008T114000
+DTEND:20251008T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251008T134500
+DTEND:20251008T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20251008T165500
+DTEND:20251008T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - прак.
+DTSTART:20251009T134500
+DTEND:20251009T151000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - л.р.
+DTSTART:20251009T152000
+DTEND:20251009T164500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251010T152000
+DTEND:20251010T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251010T165500
+DTEND:20251010T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251011T114000
+DTEND:20251011T130500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251011T134500
+DTEND:20251011T151000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251011T160000
+DTEND:20251011T173000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251013T152000
+DTEND:20251013T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251013T165500
+DTEND:20251013T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20251014T121000
+DTEND:20251014T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20251014T134500
+DTEND:20251014T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251014T165500
+DTEND:20251014T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251015T083000
+DTEND:20251015T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251015T100500
+DTEND:20251015T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251016T100500
+DTEND:20251016T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251016T114000
+DTEND:20251016T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20251017T100500
+DTEND:20251017T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20251017T134500
+DTEND:20251017T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251017T152000
+DTEND:20251017T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251017T165500
+DTEND:20251017T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251018T113000
+DTEND:20251018T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251021T165500
+DTEND:20251021T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251022T114000
+DTEND:20251022T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251022T134500
+DTEND:20251022T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20251022T165500
+DTEND:20251022T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - прак.
+DTSTART:20251023T134500
+DTEND:20251023T151000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - л.р.
+DTSTART:20251023T152000
+DTEND:20251023T164500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251024T152000
+DTEND:20251024T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251024T165500
+DTEND:20251024T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251025T114000
+DTEND:20251025T130500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251025T134500
+DTEND:20251025T151000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251025T160000
+DTEND:20251025T173000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251027T152000
+DTEND:20251027T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251027T165500
+DTEND:20251027T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20251028T121000
+DTEND:20251028T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20251028T134500
+DTEND:20251028T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251028T165500
+DTEND:20251028T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251029T083000
+DTEND:20251029T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251029T100500
+DTEND:20251029T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251030T100500
+DTEND:20251030T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251030T114000
+DTEND:20251030T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20251031T100500
+DTEND:20251031T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20251031T134500
+DTEND:20251031T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251031T152000
+DTEND:20251031T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251031T165500
+DTEND:20251031T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251101T113000
+DTEND:20251101T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251104T165500
+DTEND:20251104T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251105T114000
+DTEND:20251105T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251105T134500
+DTEND:20251105T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20251105T165500
+DTEND:20251105T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - прак.
+DTSTART:20251106T134500
+DTEND:20251106T151000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - л.р.
+DTSTART:20251106T152000
+DTEND:20251106T164500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251107T152000
+DTEND:20251107T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251107T165500
+DTEND:20251107T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251108T114000
+DTEND:20251108T130500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251108T134500
+DTEND:20251108T151000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251108T160000
+DTEND:20251108T173000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251110T152000
+DTEND:20251110T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251110T165500
+DTEND:20251110T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20251111T121000
+DTEND:20251111T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20251111T134500
+DTEND:20251111T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251111T165500
+DTEND:20251111T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251112T083000
+DTEND:20251112T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251112T100500
+DTEND:20251112T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251113T100500
+DTEND:20251113T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251113T114000
+DTEND:20251113T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20251114T100500
+DTEND:20251114T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20251114T134500
+DTEND:20251114T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251114T152000
+DTEND:20251114T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251114T165500
+DTEND:20251114T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251115T113000
+DTEND:20251115T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251118T165500
+DTEND:20251118T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251119T114000
+DTEND:20251119T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251119T134500
+DTEND:20251119T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20251119T165500
+DTEND:20251119T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - прак.
+DTSTART:20251120T134500
+DTEND:20251120T151000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - л.р.
+DTSTART:20251120T152000
+DTEND:20251120T164500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251121T152000
+DTEND:20251121T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251121T165500
+DTEND:20251121T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251122T114000
+DTEND:20251122T130500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251122T134500
+DTEND:20251122T151000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251122T160000
+DTEND:20251122T173000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251124T152000
+DTEND:20251124T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251124T165500
+DTEND:20251124T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20251125T121000
+DTEND:20251125T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20251125T134500
+DTEND:20251125T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251125T165500
+DTEND:20251125T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251126T083000
+DTEND:20251126T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251126T100500
+DTEND:20251126T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251127T100500
+DTEND:20251127T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251127T114000
+DTEND:20251127T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20251128T100500
+DTEND:20251128T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20251128T134500
+DTEND:20251128T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251128T152000
+DTEND:20251128T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251128T165500
+DTEND:20251128T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251129T113000
+DTEND:20251129T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251202T165500
+DTEND:20251202T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251203T114000
+DTEND:20251203T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251203T134500
+DTEND:20251203T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20251203T165500
+DTEND:20251203T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - прак.
+DTSTART:20251204T134500
+DTEND:20251204T151000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - л.р.
+DTSTART:20251204T152000
+DTEND:20251204T164500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251205T152000
+DTEND:20251205T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251205T165500
+DTEND:20251205T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251206T114000
+DTEND:20251206T130500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251206T134500
+DTEND:20251206T151000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251206T160000
+DTEND:20251206T173000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251208T152000
+DTEND:20251208T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251208T165500
+DTEND:20251208T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20251209T121000
+DTEND:20251209T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20251209T134500
+DTEND:20251209T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251209T165500
+DTEND:20251209T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251210T083000
+DTEND:20251210T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251210T100500
+DTEND:20251210T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251211T100500
+DTEND:20251211T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251211T114000
+DTEND:20251211T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20251212T100500
+DTEND:20251212T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20251212T134500
+DTEND:20251212T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251212T152000
+DTEND:20251212T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251212T165500
+DTEND:20251212T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251213T113000
+DTEND:20251213T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251216T165500
+DTEND:20251216T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251217T114000
+DTEND:20251217T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251217T134500
+DTEND:20251217T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20251217T165500
+DTEND:20251217T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - прак.
+DTSTART:20251218T134500
+DTEND:20251218T151000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - л.р.
+DTSTART:20251218T152000
+DTEND:20251218T164500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251219T152000
+DTEND:20251219T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в поли
+ граф. произв.  - лекц.
+DTSTART:20251219T165500
+DTEND:20251219T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:Д120
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251220T114000
+DTEND:20251220T130500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - прак.
+DTSTART:20251220T134500
+DTEND:20251220T151000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:В227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251220T160000
+DTEND:20251220T173000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251222T152000
+DTEND:20251222T164500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Оптические свойства полиграф. матер
+ иалов и продуктов  - лекц.
+DTSTART:20251222T165500
+DTEND:20251222T182000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полигр. прои
+ зв.  - лекц.
+DTSTART:20251223T121000
+DTEND:20251223T133500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в полиграфич. 
+ производстве  - лекц.
+DTSTART:20251223T134500
+DTEND:20251223T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251223T165500
+DTEND:20251223T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251224T083000
+DTEND:20251224T095500
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы технологии печатных и отдело
+ чных процессов  - лекц.
+DTSTART:20251224T100500
+DTEND:20251224T113000
+DESCRIPTION:Преподаватель:  Чижевский К.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251225T100500
+DTEND:20251225T113000
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Основы светотехники в УП  - лекц.
+DTSTART:20251225T114000
+DTEND:20251225T130500
+DESCRIPTION:Преподаватель:  Мельников А.С.
+LOCATION:В205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - лекц.
+DTSTART:20251226T100500
+DTEND:20251226T113000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - лекц.
+DTSTART:20251226T134500
+DTEND:20251226T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251226T152000
+DTEND:20251226T164500
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Методы и средства научных исследова
+ ний в ПП  - прак.
+DTSTART:20251226T165500
+DTEND:20251226T182000
+DESCRIPTION:Преподаватель:  Гнатюк С.П.
+LOCATION:В512
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Практикум по физ. культ. и спорту   - п
+ рак.
+DTSTART:20251227T113000
+DTEND:20251227T130000
+DESCRIPTION:Преподаватель: 
+LOCATION:М\, д.26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технический перевод  - прак.
+DTSTART:20251230T165500
+DTEND:20251230T182000
+DESCRIPTION:Преподаватель:  Басенко Г.В.
+LOCATION:Д104
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251231T114000
+DTEND:20251231T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Материаловедение в полиграфическом
+  производстве  - прак.
+DTSTART:20251231T134500
+DTEND:20251231T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Организационное поведение  - прак.
+DTSTART:20251231T165500
+DTEND:20251231T182000
+DESCRIPTION:Преподаватель:  Карпова Е.А.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 2  - лекц.
+DTSTART:20251029T134500
+DTEND:20251029T151000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:В201
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 2  - лекц.
+DTSTART:20251029T152000
+DTEND:20251029T164500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:В201
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 2  - лекц.
+DTSTART:20251112T134500
+DTEND:20251112T151000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:В201
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 2  - лекц.
+DTSTART:20251112T152000
+DTEND:20251112T164500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:В201
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 2  - лекц.
+DTSTART:20251126T134500
+DTEND:20251126T151000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:В201
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 2  - лекц.
+DTSTART:20251126T152000
+DTEND:20251126T164500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:В201
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 2  - лекц.
+DTSTART:20251210T134500
+DTEND:20251210T151000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:В201
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 2  - лекц.
+DTSTART:20251210T152000
+DTEND:20251210T164500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:В201
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20250918T134500
+DTEND:20250918T151000
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20250918T152000
+DTEND:20250918T164500
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20251016T134500
+DTEND:20251016T151000
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20251016T152000
+DTEND:20251016T164500
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251113T134500
+DTEND:20251113T151000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251113T152000
+DTEND:20251113T164500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251211T134500
+DTEND:20251211T151000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251211T152000
+DTEND:20251211T164500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в ПП  - 
+ л.р.
+DTSTART:20250922T152000
+DTEND:20250922T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:В228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в ПП  - 
+ л.р.
+DTSTART:20250922T165500
+DTEND:20250922T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:В228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в ПП  - 
+ л.р.
+DTSTART:20251020T152000
+DTEND:20251020T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:В228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в ПП  - 
+ л.р.
+DTSTART:20251020T165500
+DTEND:20251020T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:В228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в ПП  - 
+ л.р.
+DTSTART:20251117T152000
+DTEND:20251117T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:В228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в ПП  - 
+ л.р.
+DTSTART:20251117T165500
+DTEND:20251117T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:В228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в ПП  - 
+ л.р.
+DTSTART:20251215T152000
+DTEND:20251215T164500
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:В228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Технология формных процессов в ПП  - 
+ л.р.
+DTSTART:20251215T165500
+DTEND:20251215T182000
+DESCRIPTION:Преподаватель:  Дмитрук В.В.
+LOCATION:В228
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в ПП  - л.р.
+DTSTART:20250909T114000
+DTEND:20250909T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в ПП  - л.р.
+DTSTART:20250909T134500
+DTEND:20250909T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в ПП  - л.р.
+DTSTART:20251007T114000
+DTEND:20251007T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в ПП  - л.р.
+DTSTART:20251007T134500
+DTEND:20251007T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в ПП  - л.р.
+DTSTART:20251104T114000
+DTEND:20251104T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в ПП  - л.р.
+DTSTART:20251104T134500
+DTEND:20251104T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в ПП  - л.р.
+DTSTART:20251202T114000
+DTEND:20251202T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Полимеры и пластмассы в ПП  - л.р.
+DTSTART:20251202T134500
+DTEND:20251202T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: Оптические свойства упак. материал
+ ов и продуктов  - прак.
+DTSTART:20250923T114000
+DTEND:20250923T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: Оптические свойства упак. материал
+ ов и продуктов  - прак.
+DTSTART:20250923T134500
+DTEND:20250923T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: Оптические свойства упак. материал
+ ов и продуктов  - прак.
+DTSTART:20251021T114000
+DTEND:20251021T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: Оптические свойства упак. материал
+ ов и продуктов  - прак.
+DTSTART:20251021T134500
+DTEND:20251021T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: Оптические свойства упак. материал
+ ов и продуктов  - прак.
+DTSTART:20251118T114000
+DTEND:20251118T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: Оптические свойства упак. материал
+ ов и продуктов  - прак.
+DTSTART:20251118T134500
+DTEND:20251118T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: Оптические свойства упак. материал
+ ов и продуктов  - прак.
+DTSTART:20251216T114000
+DTEND:20251216T130500
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: Оптические свойства упак. материал
+ ов и продуктов  - прак.
+DTSTART:20251216T134500
+DTEND:20251216T151000
+DESCRIPTION:Преподаватель:  Груздева И.Г.
+LOCATION:В229
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20250911T100500
+DTEND:20250911T113000
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20250911T114000
+DTEND:20250911T130500
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20250925T100500
+DTEND:20250925T113000
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20250925T114000
+DTEND:20250925T130500
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20251009T100500
+DTEND:20251009T113000
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20251009T114000
+DTEND:20251009T130500
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20251023T100500
+DTEND:20251023T113000
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:ФиК химия\,. ч. 1  - л.р.
+DTSTART:20251023T114000
+DTEND:20251023T130500
+DESCRIPTION:Преподаватель: 
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251106T100500
+DTEND:20251106T113000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251106T114000
+DTEND:20251106T130500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251120T100500
+DTEND:20251120T113000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251120T114000
+DTEND:20251120T130500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251204T100500
+DTEND:20251204T113000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251204T114000
+DTEND:20251204T130500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251218T100500
+DTEND:20251218T113000
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY: ФиК химия\, ч. 2  - л.р.
+DTSTART:20251218T114000
+DTEND:20251218T130500
+DESCRIPTION:Преподаватель:  Витухновская И.И.
+LOCATION:БМ507
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 1  - лекц.
+DTSTART:20250912T083000
+DTEND:20250912T095500
+DESCRIPTION:Преподаватель:  Михаилиди А.М.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 1  - лекц.
+DTSTART:20250912T100500
+DTEND:20250912T113000
+DESCRIPTION:Преподаватель:  Михаилиди А.М.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 1  - лекц.
+DTSTART:20250926T083000
+DTEND:20250926T095500
+DESCRIPTION:Преподаватель:  Михаилиди А.М.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 1  - лекц.
+DTSTART:20250926T100500
+DTEND:20250926T113000
+DESCRIPTION:Преподаватель:  Михаилиди А.М.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 1  - лекц.
+DTSTART:20251010T083000
+DTEND:20251010T095500
+DESCRIPTION:Преподаватель:  Михаилиди А.М.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 1  - лекц.
+DTSTART:20251010T100500
+DTEND:20251010T113000
+DESCRIPTION:Преподаватель:  Михаилиди А.М.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 1  - лекц.
+DTSTART:20251024T083000
+DTEND:20251024T095500
+DESCRIPTION:Преподаватель:  Михаилиди А.М.
+LOCATION:ДО
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Физ. и колл. химия\, ч. 1  - лекц.
+DTSTART:20251024T100500
+DTEND:20251024T113000
+DESCRIPTION:Преподаватель:  Михаилиди А.М.
+LOCATION:ДО
+END:VEVENT
+END:VCALENDAR
